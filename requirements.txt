@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+google
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
